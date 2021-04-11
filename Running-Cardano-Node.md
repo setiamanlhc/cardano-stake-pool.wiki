@@ -46,7 +46,7 @@ sudo systemctl start cardano_node
 ```
 check cardano_node status
 ```
-sudo systemctl status node_exporter
+sudo systemctl status cardano_node
 ```
 
 
