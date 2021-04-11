@@ -12,13 +12,7 @@ After=multi-user.target
 
 [Service]
 Type=simple
-ExecStart=/usr/local/bin/cardano-node run \
- --topology $NODE_TOPOLOGY \
- --database-path $NODE_DBPATH \
- --socket-path $NODE_SOCKETPATH \
- --host-addr $NODE_HOSTADDR \
- --port $NODE_PORT \
- --config $NODE_CONFIG
+ExecStart=cardano-node run --topology $NODE_TOPOLOGY --database-path $NODE_DBPATH --socket-path $NODE_SOCKETPATH --host-addr NODE_HOSTADDR --port $NODE_PORT --config $NODE_CONFIG
 KillSignal = SIGINT
 RestartKillSignal = SIGINT
 StandardOutput=journal
