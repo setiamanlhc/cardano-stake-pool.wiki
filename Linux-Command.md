@@ -8,5 +8,5 @@ cat /etc/os-version
 
 Copy directory and its entire content to other directory. Reference from [her](https://www.cyberciti.biz/faq/copy-folder-linux-command-line/)
 ```
-cp -avr libsodium /etc/cardano-node/libsodium
+sudo cp -avr libsodium /etc/cardano-node/libsodium
 ```
