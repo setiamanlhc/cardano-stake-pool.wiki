@@ -10,3 +10,7 @@ Copy directory and its entire content to other directory. Reference from [her](h
 ```
 sudo cp -avr libsodium /etc/cardano-node/libsodium
 ```
+# Debugging Linux Service
+
+#systemd
+https://containersolutions.github.io/runbooks/posts/linux/debug-systemd-service-units/
